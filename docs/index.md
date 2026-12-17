@@ -1,24 +1,26 @@
-# BrailleFrontMatterGenerator
+# Braille Front Matter Generator
 
-This is the initial documentation landing page for **BrailleFrontMatterGenerator**. Project-specific guides will be added here as the documentation develops.
+A JavaFX desktop application intended to replace front-matter generation functions that were available in BrailleBlaster v1 but are no longer present in later versions.
 
-## Source code
+[Source repository](https://github.com/mrhunsaker/BrailleFrontMatterGenerator)
 
-The source code, downloads, issue tracking, and project history are available in the GitHub repository:
+## Purpose
 
-- [https://github.com/mrhunsaker/BrailleFrontMatterGenerator](https://github.com/mrhunsaker/BrailleFrontMatterGenerator)
+Braille transcription workflows commonly require standardized front matter before the body of a document. This project aims to provide a dedicated GUI for generating that material without depending on the removed BrailleBlaster v1 functions.
 
-## Get the source
+The repository's current README provides only a short project description. Detailed feature lists, supported input/output formats, exact field requirements, build instructions, and supported Java/JavaFX versions are not documented there yet. This guide therefore describes the stated purpose and points users to the source rather than inventing UI steps or output behavior.
 
-Clone the repository with Git:
+## Getting started
 
-```bash
-git clone https://github.com/mrhunsaker/BrailleFrontMatterGenerator.git
-cd BrailleFrontMatterGenerator
-```
+1. Open the [repository](https://github.com/mrhunsaker/BrailleFrontMatterGenerator) and review its current source files and any release assets.
+2. Check the project build configuration to identify the required JDK and JavaFX dependencies.
+3. If a packaged release is available, follow its included instructions; otherwise use the build method defined by the project configuration.
+4. Test generated front matter against the intended Braille production workflow before using it for a production transcription.
 
-For release assets or downloadable files, see the repository's GitHub page.
+## Validation
 
-## Documentation status
+Before distributing generated files, verify that names, titles, pagination or volume details, and any other required front-matter elements match the source document and applicable transcription standards. The generator should be treated as a productivity aid; the resulting document still requires review by a qualified transcriber or proofreader.
 
-This page is a starting point. Consult the repository README and source files for current project details.
+## Contributing documentation
+
+Useful additions to this guide as the project develops include a screenshot-free step-by-step workflow, a field reference, supported output formats, build/run commands, and representative sample output. Report problems through the [GitHub repository](https://github.com/mrhunsaker/BrailleFrontMatterGenerator).
