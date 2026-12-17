@@ -1,0 +1,6 @@
+site_name: BrailleFrontMatterGenerator
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/BrailleFrontMatterGenerator
+
+theme:
+  name: catppuccin
