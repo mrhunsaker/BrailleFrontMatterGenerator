@@ -1,6 +1,6 @@
 # Braille Front Matter Generator
 
-A JavaFX desktop application intended to replace front-matter generation functions that were available in BrailleBlaster v1 but are no longer present in later versions.
+A project description for a proposed JavaFX desktop application intended to replace front-matter generation functions that were available in BrailleBlaster v1. The current repository does not yet contain buildable application source.
 
 [Source repository](https://github.com/mrhunsaker/BrailleFrontMatterGenerator)
 
@@ -24,3 +24,7 @@ Before distributing generated files, verify that names, titles, pagination or vo
 ## Contributing documentation
 
 Useful additions to this guide as the project develops include a screenshot-free step-by-step workflow, a field reference, supported output formats, build/run commands, and representative sample output. Report problems through the [GitHub repository](https://github.com/mrhunsaker/BrailleFrontMatterGenerator).
+
+## Current source status
+
+- [Source and implementation status](source-status.md) — the repository currently contains a project description but no buildable JavaFX source or release artifact.
